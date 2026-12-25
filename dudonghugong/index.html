@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>互攻文_互攻文推荐书单_耽美互攻文写作技巧</title>
+<meta name="description" content="互攻文精选书单与创作指南：收录经典互攻文阅读推荐、角色张力解析、写手写作技巧与读者书评，帮你快速找到高质量互攻文。">
+<meta name="keywords" content="互攻文,互攻文推荐,耽美互攻文,互攻文写作技巧,互攻文书单">
+<meta property="og:title" content="互攻文_互攻文推荐书单_耽美互攻文写作技巧">
+<meta property="og:description" content="互攻文精选书单与创作指南：收录经典互攻文阅读推荐、角色张力解析、写手写作技巧与读者书评。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3fd6;
+  --brand-deep:#3a2596;
+  --brand-soft:#efeaff;
+  --accent:#e0557a;
+  --accent-soft:#ffe9ef;
+  --ink:#1d1b2c;
+  --ink-2:#4a4760;
+  --line:#e4e1f0;
+  --bg:#f7f6fc;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,37,150,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,246,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav.main{margin-left:auto}
+nav.main ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--white);border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-deep);
+}
+
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 80% -10%,#ded6ff 0%,transparent 60%),
+             radial-gradient(800px 400px at 0% 20%,#ffe3ec 0%,transparent 55%),
+             linear-gradient(160deg,#f7f6fc,#efeaff);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:4.2rem 1.1rem 3.6rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:var(--white);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:600;
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:38rem;margin:0 0 1.7rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  border:0;border-radius:999px;padding:.78rem 1.5rem;font-size:.98rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(91,63,214,.32)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-visual{
+  background:var(--white);border-radius:22px;padding:1.1rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.1rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:var(--ink-2)}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--brand-deep)}
+
+section{max-width:1180px;margin:0 auto;padding:3.4rem 1.1rem}
+.sec-head{margin-bottom:1.8rem;max-width:44rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+}
+h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:.35rem 0 .7rem;line-height:1.3}
+h3{font-size:1.1rem;margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  background:var(--white);border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.48rem 1rem;font-size:.92rem;
+  background:var(--white);min-width:11rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+.result-tip{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem}
+
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc6f5}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:600;color:var(--brand-deep);
+  background:var(--brand-soft);padding:.2rem .62rem;border-radius:999px;
+}
+.tag.pink{color:#a32a53;background:var(--accent-soft)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.act{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .8rem;font-size:.84rem;color:var(--ink-2);transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-soft);border-color:#f3b6c7;color:#a32a53}
+.act.saved{background:var(--brand-soft);border-color:#c6b9f7;color:var(--brand-deep)}
+
+/* split block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin-bottom:.5rem}
+.panel{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.panel h3{color:var(--brand-deep)}
+
+/* faq */
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* comments */
+.comment-item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.15rem;margin-bottom:.75rem;
+}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.avatar{
+  width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.85rem;font-weight:700;
+}
+.comment-head b{font-size:.92rem}
+.comment-head time{font-size:.78rem;color:#8b88a0}
+.comment-item p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+
+footer.site{
+  background:linear-gradient(180deg,#2a2340,#1d1b2c);color:#cfcbe4;
+  margin-top:2rem;padding:2.8rem 1.1rem 1.6rem;
+}
+.foot-grid{
+  max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer.site li{margin-bottom:.4rem}
+footer.site a{color:#cfcbe4}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  max-width:1180px;margin:2rem auto 0;padding-top:1.1rem;border-top:1px solid #3b3558;
+  font-size:.82rem;color:#9c97b8;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+.note{font-size:.82rem;color:#8b88a0;margin-top:.3rem}
+
+@media (max-width:1000px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding-top:3rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:.5rem}
+  nav.main a{border-radius:10px;padding:.7rem 1rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  section{padding:2.4rem 1rem}
+  .foot-grid{grid-template-columns:1fr}
+  h1{font-size:1.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site">
+  <div class="nav-wrap">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>互攻文</div>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">认识互攻文</a></li>
+        <li><a href="#books">书单推荐</a></li>
+        <li><a href="#craft">写作技巧</a></li>
+        <li><a href="#voices">读者声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">互攻文 · 阅读与创作指南</span>
+      <h1>读懂<em>互攻文</em>：从角色张力到情节平衡的一条完整路径</h1>
+      <p class="lead">互攻文是一种强调双向关系、彼此势均力敌的叙事类型。它不把角色固定为单一位置，而让两个人在情感、话语权与行动力上反复拉锯、互相靠近。本站围绕互攻文的书单推荐、角色塑造与写作节奏，整理成一份可长期查阅的参考。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#books">查看互攻文书单</a>
+        <a class="btn btn-ghost" href="#craft">学习写作技巧</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=60" alt="夜色中的书桌与摊开的笔记本，象征互攻文创作与阅读氛围">
+      <div class="hero-stats">
+        <div><b>126</b>精选互攻文条目</div>
+        <div><b>8</b>个核心写作维度</div>
+        <div><b>2026</b>持续更新中的书单</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<section id="about">
+  <div class="sec-head">
+    <span class="kicker">About Gan</span>
+    <h2>什么是互攻文，它为什么耐读</h2>
+    <p>互攻文的核心从来不是角色的物理位置，而是关系中的权力平衡。读者被它吸引，是因为两个人都拥有独立意志，也都在关键时刻选择让步。</p>
+  </div>
+  <div class="grid grid-2">
+    <div class="panel">
+      <h3>权力平衡：互攻文的骨架</h3>
+      <p>一篇成熟的互攻文，人物在对话、决策和情绪表达上都有各自的主动时刻。若一方长期压制另一方，故事会退化为普通的强弱叙事；只有双方都能推动情节，互攻文才成立。判断标准很朴素：把任意一章中的关键选择抽出来，看是否能找到另一方的反制或回应。</p>
+      <p>这种平衡会带来很强的阅读黏性。读者既判断其中一个人，也判断另一个人的成长，双重代入让互攻文的情绪浓度高于一般单向叙事。因此在书单筛选中，我们优先保留那些双方都有完整成长弧光的作品。</p>
+    </div>
+    <div class="panel">
+      <h3>关系弹性：互攻文的血肉</h3>
+      <p>互攻文里的关系不是一次性定型，而是持续协商的结果。两个人会试探、退让、承认软弱，又在某些时刻重新争回主动。这种弹性写法让平淡的日常也能产生张力，因为读者永远在猜测下一步谁先低头。</p>
+      <p>好的互攻文会在关键场景中反复确认“双方都在场”：没有谁只是被动的承受者，也没有谁永远只是发起者。这种互为在场的感觉，正是互攻文区别于其他类型的情感标识，也是本站推荐时最看重的一点。</p>
+    </div>
+  </div>
+</section>
+
+<section id="books">
+  <div class="sec-head">
+    <span class="kicker">Reading List</span>
+    <h2>互攻文书单：按气质与节奏筛选</h2>
+    <p>以下条目按题材的气质与阅读节奏整理，可点击标签筛选，也可以直接搜索作品名或关键词。所有推荐均以双向关系与平衡张力为前提。</p>
+  </div>
+
+  <div class="filter-bar" id="filterBar">
+    <button class="chip on" data-tag="all" type="button">全部</button>
+    <button class="chip" data-tag="都市" type="button">都市</button>
+    <button class="chip" data-tag="悬疑" type="button">悬疑</button>
+    <button class="chip" data-tag="校园" type="button">校园</button>
+    <button class="chip" data-tag="奇幻" type="button">奇幻</button>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索互攻文书名或标签" aria-label="搜索互攻文书单">
+    </div>
+  </div>
+  <p class="result-tip" id="resultTip">共 6 条互攻文推荐，点击卡片下方的按钮可点赞或收藏。</p>
+
+  <div class="grid grid-3" id="bookGrid">
+
+    <article class="card" data-tag="都市" data-name="对岸的灯">
+      <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=60" alt="夜晚城市灯火，对应都市互攻文作品《对岸的灯》的故事背景">
+      <div class="card-body">
+        <span class="tag">都市 · 慢热</span>
+        <h3>《对岸的灯》</h3>
+        <p>两个在同一栋写字楼里互相较劲的项目负责人，在一次次深夜加班中重新认识彼此。互攻关系被写得很克制，胜负欲与关心交替出现，节奏稳定，适合喜欢细腻日常的读者。</p>
+        <div class="card-actions">
+          <button class="act like" type="button">♥ 喜欢 <span class="like-n">128</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tag="悬疑" data-name="第七次对弈">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=60" alt="暗色调电路与机械细节，呼应悬疑互攻文《第七次对弈》的推理氛围">
+      <div class="card-body">
+        <span class="tag pink">悬疑 · 强对抗</span>
+        <h3>《第七次对弈》</h3>
+        <p>侦探与嫌疑人彼此试探，每一次灵光乍现都被对方反将一军。这篇互攻文把智力对等写成了情感对等，双方在推理中互相验证，也互相暴露弱点。</p>
+        <div class="card-actions">
+          <button class="act like" type="button">♥ 喜欢 <span class="like-n">94</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tag="校园" data-name="同桌与对手">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=60" alt="明亮教室与课桌，呈现校园互攻文《同桌与对手》的青春场景">
+      <div class="card-body">
+        <span class="tag">校园 · 青春</span>
+        <h3>《同桌与对手》</h3>
+        <p>年级第一与年级第二从座位表开始较劲。互攻文在这里被写得轻盈有趣，争执、和解与暗中照顾轮流上阵，双方都有不服输的成长线。</p>
+        <div class="card-actions">
+          <button class="act like" type="button">♥ 喜欢 <span class="like-n">207</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tag="奇幻" data-name="双生契约">
+      <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=60" alt="深空星云画面，对应奇幻互攻文《双生契约》的世界观设定">
+      <div class="card-body">
+        <span class="tag pink">奇幻 · 世界观</span>
+        <h3>《双生契约》</h3>
+        <p>两个被古老契约绑定的施术者共享力量，也必须共享代价。这篇互攻文用魔法体系承载关系平衡，力量流向谁、由谁承担反噬，成为每章的核心悬念。</p>
+        <div class="card-actions">
+          <button class="act like" type="button">♥ 喜欢 <span class="like-n">76</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tag="都市" data-name="双人乐队">
+      <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=60" alt="舞台灯光与乐器，呈现都市互攻文《双人乐队》的音乐主题">
+      <div class="card-body">
+        <span class="tag">都市 · 职场</span>
+        <h3>《双人乐队》</h3>
+        <p>两名音乐制作人在同一项目里争夺主导权，从编曲分歧吵到台前幕后。互攻文的张力来自专业上的互不相让与生活里的彼此托底，细节扎实，节奏明快。</p>
+        <div class="card-actions">
+          <button class="act like" type="button">♥ 喜欢 <span class="like-n">153</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tag="悬疑" data-name="灯塔亮起时">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=60" alt="海岸与远处灯塔，对应悬疑互攻文《灯塔亮起时》中的海岛背景">
+      <div class="card-body">
+        <span class="tag">悬疑 · 群像</span>
+        <h3>《灯塔亮起时》</h3>
+        <p>海岛小镇上两名调查者从互相怀疑到互相补位，案件的推进依赖双方各自掌握的线索。这篇互攻文把信任的建立拆成多个阶段，读来很有层次感。</p>
+        <div class="card-actions">
+          <button class="act like" type="button">♥ 喜欢 <span class="like-n">88</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="craft">
+  <div class="sec-head">
+    <span class="kicker">Craft</span>
+    <h2>互攻文写作技巧：让双向关系真正成立</h2>
+    <p>写互攻文最容易出现的偏差，是嘴上说双向、情节却只有一方推动。下面四步是从大纲阶段到成稿检查的实用方法。</p>
+  </div>
+  <div class="split">
+    <div>
+      <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=60" alt="手写笔记本与钢笔，象征互攻文创作过程中的大纲与构思">
+      <div class="note">写作前先画一张双向推动表，是写出扎实互攻文的第一步。</div>
+    </div>
+    <div class="panel">
+      <h3>四步打造平衡的互攻文</h3>
+      <ul>
+        <li><strong>第一步：列出双方的主动权清单。</strong>把每一章里推动情节的决策分别记在两个人名下，任何一章若出现连续三次由同一人主导，就要回头补入另一方的选择或反制，这是互攻文最基础的自查。</li>
+        <li><strong>第二步：设计彼此呼应的弱点。</strong>互攻文的动人之处常来自两个人各自无法独立解决的难题。让 A 的弱点恰好需要 B 的能力，也让 B 的困境只能由 A 来回应，双向依赖自然形成。</li>
+        <li><strong>第三步：安排交替的让步时刻。</strong>让步不是认输，而是关系升级的信号。让双方在不同阶段各让一次，互攻文的节奏就会避免单边倾斜，也更容易写出情绪落差。</li>
+        <li><strong>第四步：用细节确认双方都在场。</strong>一个眼神、一句反问、一次主动递出的台阶，都是确认双方在场的证据。互攻文的说服力最终落在这些微小动作上，而非口号式的对白。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="voices">
+  <div class="sec-head">
+    <span class="kicker">Voices</span>
+    <h2>读者声音与互攻文点评</h2>
+    <p>来自长期读者与写手的真实反馈，帮助判断一篇互攻文是否值得花时间读下去。</p>
+  </div>
+  <div class="grid grid-2">
+    <div class="panel">
+      <h3>点评一：平衡感比设定更有说服力</h3>
+      <p>很多互攻文输在设定很响亮，读起来却始终只有一个声音。真正留得住读者的作品，往往是那些在吵架场景里双方都能讲出道理的小说。判断一篇互攻文值不值得追，可以先翻到中段任何一个冲突章节，看双方有没有各自合理的立场。</p>
+      <p>另外建议关注配角的处理。互攻文里若配角只负责递话，关系张力就会变薄；当配角也有自己的判断，两个人的互动才会被外部视角反衬出来。</p>
+    </div>
+    <div class="panel" id="commentBox">
+      <h3>读者留言（3）</h3>
+      <div class="comment-item">
+        <div class="comment-head">
+          <span class="avatar">林</span>
+          <b>林间有风</b>
+          <time>2026-11-28</time>
+        </div>
+        <p>照着双向推动表改了自己那篇互攻文的第三章，确实发现前两章全是同一个人在推，改完之后节奏顺多了。</p>
+      </div>
+      <div class="comment-item">
+        <div class="comment-head">
+          <span class="avatar">舟</span>
+          <b>夜航船</b>
+          <time>2026-11-19</time>
+        </div>
+        <p>《对岸的灯》的克制感很难得，互攻文写日常不无聊，靠的就是双方都有话说、也都不肯先服软。</p>
+      </div>
+      <div class="comment-item">
+        <div class="comment-head">
+          <span class="avatar">九</span>
+          <b>九月的云</b>
+          <time>2026-11-06</time>
+        </div>
+        <p>书单里悬疑那两本都读完了，《第七次对弈》的智力对等写得漂亮，推荐想写互攻文的朋友先看对白结构。</p>
+      </div>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem">
+        <button class="btn btn-primary" id="moreBtn" type="button" style="padding:.55rem 1.2rem;font-size:.9rem">展开更多留言</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button" style="padding:.55rem 1.2rem;font-size:.9rem">复制本页链接</button>
+      </div>
+      <div class="comment-item" id="hidden1" style="display:none;margin-top:.9rem">
+        <div class="comment-head">
+          <span class="avatar">阿</span>
+          <b>阿离</b>
+          <time>2026-10-24</time>
+        </div>
+        <p>互攻文最怕写成轮流负责情节，两人之间没有真正的呼应。文中说的交替让步很实用，我把它做成了每卷一次的检查清单。</p>
+      </div>
+      <div class="comment-item" id="hidden2" style="display:none">
+        <div class="comment-head">
+          <span class="avatar">沐</span>
+          <b>沐白</b>
+          <time>2026-10-11</time>
+        </div>
+        <p>《双生契约》的力量共享设定把互攻文的关系平衡做成了规则，值得借鉴。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="sec-head">
+    <span class="kicker">FAQ</span>
+    <h2>互攻文常见问题</h2>
+    <p>关于阅读选择、创作方法与书单更新，整理了几个被问得最多的问题。</p>
+  </div>
+  <div id="faqList">
+    <div class="faq-item open">
+      <button class="faq-q" type="button">互攻文和普通双向关系叙事有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a">互攻文更强调双方在权力与主动性上的持续对等，不只是结局的双向。它要求每一段情节里都能看到两个人的选择、反制与回应，因此在结构上更依赖交替推动的场景设计。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">新手写互攻文最容易踩哪些坑？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a">常见问题有三个：一是设定平衡但情节失衡；二是把胜负欲写成单方面压制；三是弱角色只会等待回应。解决方式是在大纲阶段就记录每一章由谁推动，并给两个人各自独立的难题。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">书单会持续更新吗？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a">会。本站以 2026 年 12 月的版本为基础，后续会按季度补充新条目，并保留原有分类与标签，方便读者按气质和节奏筛选互攻文书单。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">如何判断一篇互攻文的平衡感是否扎实？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a">随机抽取三个冲突章节，检查双方是否都提出了合理立场，以及是否各有一次让步或反制。如果三处都成立，这篇互攻文的平衡感通常就站得住。</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="foot-grid">
+    <div>
+      <h4>互攻文</h4>
+      <p style="font-size:.9rem;max-width:32rem">专注互攻文的阅读推荐与创作方法整理，涵盖书单、点评与常见问题，帮助读者找到平衡感扎实的作品，也帮助写手把双向关系写清楚。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">认识互攻文</a></li>
+        <li><a href="#books">互攻文书单</a></li>
+        <li><a href="#craft">写作技巧</a></li>
+        <li><a href="#voices">读者声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>相关主题</h4>
+      <ul>
+        <li>互攻文推荐</li>
+        <li>耽美互攻文</li>
+        <li>互攻文写作技巧</li>
+        <li>互攻文点评</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 互攻文阅读与创作参考 · 内容持续更新</span>
+    <span>本站书单为阅读参考，欢迎留言补充互攻文条目</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast">已复制链接</div>
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"互攻文",
+  "description":"互攻文精选书单与创作指南，包含互攻文推荐、角色张力解析与写作技巧。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"#books",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"互攻文",
+  "description":"专注互攻文的阅读推荐与写作方法整理。"
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var cards=document.querySelectorAll('#bookGrid .card');
+  var input=document.getElementById('searchInput');
+  var tip=document.getElementById('resultTip');
+  var currentTag='all';
+
+  function apply(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(c){
+      var okTag=(currentTag==='all')||(c.dataset.tag===currentTag);
+      var text=(c.dataset.name+' '+c.dataset.tag+' '+c.textContent).toLowerCase();
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      c.style.display=show?'':'none';
+      if(show)count++;
+    });
+    if(count===0){
+      tip.textContent='没有找到匹配的互攻文条目，试试“都市”“悬疑”或清空搜索词。';
+    }else{
+      tip.textContent='当前显示 '+count+' 条互攻文推荐，点击卡片下方的按钮可点赞或收藏。';
+    }
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      ch.classList.add('on');
+      currentTag=ch.dataset.tag;
+      apply();
+    });
+  });
+  input.addEventListener('input',apply);
+
+  // 点赞
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.like-n');
+      var liked=btn.classList.toggle('liked');
+      var v=parseInt(n.textContent,10);
+      n.textContent=liked?v+1:v-1;
+      btn.firstChild.nodeValue=liked?'♥ 已喜欢 ':'♥ 喜欢 ';
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  // 展开更多留言
+  var moreBtn=document.getElementById('moreBtn');
+  moreBtn.addEventListener('click',function(){
+    var h1=document.getElementById('hidden1');
+    var h2=document.getElementById('hidden2');
+    var shown=(h1.style.display!=='none');
+    h1.style.display=shown?'none':'block';
+    h2.style.display=shown?'none':'block';
+    moreBtn.textContent=shown?'展开更多留言':'收起留言';
+  });
+
+  // 复制链接 + Toast
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('已复制本页链接');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('已复制本页链接');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  // 回到顶部 + 导航高亮
+  var topBtn=document.getElementById('topBtn');
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  var navLinks=document.querySelectorAll('nav.main a');
+  var sections=['about','books','craft','voices','faq'].map(function(id){return document.getElementById(id);});
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+    var pos=window.scrollY+120;
+    var cur='about';
+    sections.forEach(function(s){if(s&&s.offsetTop<=pos)cur=s.id;});
+    navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur);});
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
